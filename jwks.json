@@ -3,11 +3,11 @@
     {
       "use": "sig",
       "kty": "EC",
-      "kid": "stage1-test-key",
+      "kid": "stage3-enclave-key",
       "crv": "P-256",
       "alg": "ES256",
-      "x": "6zATbBZ3_4Km93gtsVzAz4byp_Vqs9nnLTPJEYgsO4U",
-      "y": "eAdUtxCnC_Z9YkPkoWHECSSawOpOxx-U3khsfEpYayQ"
+      "x": "K4pdypKsqdaezVWNQ_uLLtQcYj14BEI8c0EmznxmElA",
+      "y": "EnRmoZugwMHx6KTAO-VqTVjUlTtyZnoPvjp7hpqwj9Q"
     }
   ]
 }
