@@ -3,11 +3,11 @@
     {
       "use": "sig",
       "kty": "EC",
-      "kid": "stage1-test-key",
+      "kid": "stage5-checker-key",
       "crv": "P-256",
       "alg": "ES256",
-      "x": "jO2s-pUvVw7BBifv13XnVTmjAr7QVDD7HaszMcW5twg",
-      "y": "74BEi9pZOyxPXZiYNRj4pvAVwcgjPzG2j6ZoM7ND22M"
+      "x": "5TCalRxbns54DpA3yg3yjby1GBz-FlOcSu0EC_FwRHo",
+      "y": "d19N3SppOkKDaPFH9-1Ns5SFdutkIo_HWRiH5hYZPWI"
     }
   ]
 }
